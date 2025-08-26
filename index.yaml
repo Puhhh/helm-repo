@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  custom-manifest:
+  - apiVersion: v2
+    created: "2025-08-26T16:59:31.496797+03:00"
+    description: A Helm chart that applies Kubernetes manifests specified in values
+      as it is
+    digest: f2ac1b52e9f66ead9f492deb4acd72af2565c80f03a1488a30e17f9cf042b7b1
+    name: custom-manifest
+    type: application
+    urls:
+    - https://puhhh.github.io/helm-repo/custom-manifest-0.0.1.tgz
+    version: 0.0.1
+generated: "2025-08-26T16:59:31.495968+03:00"
