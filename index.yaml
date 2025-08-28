@@ -2,7 +2,7 @@ apiVersion: v1
 entries:
   custom-manifest:
   - apiVersion: v2
-    created: "2025-08-26T16:59:31.496797+03:00"
+    created: "2025-08-28T10:49:15.679611+03:00"
     description: A Helm chart that applies Kubernetes manifests specified in values
       as it is
     digest: f2ac1b52e9f66ead9f492deb4acd72af2565c80f03a1488a30e17f9cf042b7b1
@@ -11,4 +11,21 @@ entries:
     urls:
     - https://puhhh.github.io/helm-repo/custom-manifest-0.0.1.tgz
     version: 0.0.1
-generated: "2025-08-26T16:59:31.495968+03:00"
+  local-path-provisioner:
+  - apiVersion: v1
+    appVersion: v0.0.32
+    created: "2025-08-28T10:49:15.680066+03:00"
+    description: Use HostPath for persistent local storage with Kubernetes
+    digest: 8c78cd3a00b8f136adc4d9cdcb9c6ee7f4c436873816fe532fcb8a533850918e
+    home: https://github.com/rancher/local-path-provisioner
+    keywords:
+    - storage
+    - hostpath
+    kubeVersion: '>=1.12.0-r0'
+    name: local-path-provisioner
+    sources:
+    - https://github.com/rancher/local-path-provisioner.git
+    urls:
+    - https://puhhh.github.io/helm-repo/local-path-provisioner-0.0.32.tgz
+    version: 0.0.32
+generated: "2025-08-28T10:49:15.678563+03:00"
